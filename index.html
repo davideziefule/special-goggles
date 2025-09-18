@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play & Stay Club | Creative Play Space for Children</title>
+    <meta name="description" content="A magical play space where children explore, create, and learn through themed activities, sensory play, and creative workshops in a safe environment.">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Comic Neue', cursive;
+        }
+        .heading-font {
+            font-family: 'Baloo 2', cursive;
+        }
+        .playful-bg {
+            background: linear-gradient(135deg, #f9f0ff 0%, #e3f2fd 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(90deg, #ff9a9e 0%, #fad0c4 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .age-badge {
+            border-radius: 20px;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="playful-bg text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="heading-font text-2xl font-bold text-pink-600 flex items-center">
+                <i data-feather="smile" class="mr-2"></i> Play & Stay Club
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-pink-500 transition">About</a>
+                <a href="#schedule" class="hover:text-pink-500 transition">Schedule</a>
+                <a href="#birthdays" class="hover:text-pink-500 transition">Birthdays</a>
+                <a href="#gallery" class="hover:text-pink-500 transition">Gallery</a>
+                <a href="#contact" class="hover:text-pink-500 transition">Contact</a>
+            </div>
+            <a href="#booking" class="btn-primary text-white px-6 py-2 rounded-full font-bold shadow-md">
+                Book Now
+            </a>
+            <button class="md:hidden" id="mobile-menu-button">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-white w-full px-4 py-3" id="mobile-menu">
+            <a href="#about" class="block py-2 hover:text-pink-500">About</a>
+            <a href="#schedule" class="block py-2 hover:text-pink-500">Schedule</a>
+            <a href="#birthdays" class="block py-2 hover:text-pink-500">Birthdays</a>
+            <a href="#gallery" class="block py-2 hover:text-pink-500">Gallery</a>
+            <a href="#contact" class="block py-2 hover:text-pink-500">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="heading-font text-5xl md:text-6xl font-bold mb-6 text-pink-600">
+                    Stay <span class="text-blue-500">&</span> Play!
+                </h1>
+                <p class="text-xl mb-8">
+                    A magical space where little ones explore, create, and make wonderful memories through play.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#booking" class="btn-primary text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg">
+                        Book Your Visit
+                    </a>
+                    <a href="#about" class="border-2 border-pink-400 text-pink-600 px-8 py-3 rounded-full font-bold text-lg">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <img src="http://static.photos/children/1024x576/1" alt="Children playing together" class="rounded-2xl shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                <span class="text-pink-500">Who</span> We Are
+            </h2>
+            <div class="flex flex-col md:flex-row items-center mb-16">
+                <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/children/640x360/2" alt="Children engaged in creative activities" class="rounded-2xl shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h3 class="heading-font text-3xl font-bold mb-4 text-blue-600">Our Play Philosophy</h3>
+                    <p class="mb-6 text-lg">
+                        We believe children learn best through play. Our carefully designed space and activities encourage creativity, social skills, and joyful discovery.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-pink-100 p-2 rounded-full mr-4">
+                                <i data-feather="heart" class="text-pink-500"></i>
+                            </div>
+                            <p>Safe, nurturing environment for children aged 6 months to 6 years</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i data-feather="activity" class="text-blue-500"></i>
+                            </div>
+                            <p>Themed play sessions that change weekly to spark imagination</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-yellow-100 p-2 rounded-full mr-4">
+                                <i data-feather="music" class="text-yellow-500"></i>
+                            </div>
+                            <p>Music, movement, arts & crafts, and sensory experiences</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Expect Section -->
+    <section class="py-16 px-4 playful-bg">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                What <span class="text-pink-500">To</span> Expect
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-pink-500 text-white age-badge">Under 3s</div>
+                    </div>
+                    <h3 class="heading-font text-2xl font-bold mb-4 text-blue-600">Gentle Play & Bonding</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pink-500 mr-2"></i>
+                            <span>Soft play area with age-appropriate equipment</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pink-500 mr-2"></i>
+                            <span>Interactive nursery rhymes and songs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pink-500 mr-2"></i>
+                            <span>Sensory play with textures, lights, and sounds</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pink-500 mr-2"></i>
+                            <span>Parent/carer participation encouraged</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-500 text-white age-badge">3+ Years</div>
+                    </div>
+                    <h3 class="heading-font text-2xl font-bold mb-4 text-blue-600">Creative Adventures</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-blue-500 mr-2"></i>
+                            <span>Themed arts & crafts projects</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-blue-500 mr-2"></i>
+                            <span>Interactive storytelling and drama</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-blue-500 mr-2"></i>
+                            <span>Treasure hunts and movement games</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-blue-500 mr-2"></i>
+                            <span>Option for drop-off sessions (3+ only)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-4" data-aos="fade-up">
+                Upcoming <span class="text-pink-500">Sessions</span>
+            </h2>
+            <p class="text-center mb-12 text-lg">Sundays 10am-5pm | Drop-in or book in advance</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Session 1 -->
+                <div class="border-2 border-pink-100 rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <img src="http://static.photos/children/640x360/3" alt="Underwater theme" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="heading-font text-2xl font-bold">Underwater Adventure</h3>
+                            <div class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-bold">3+</div>
+                        </div>
+                        <p class="text-gray-600 mb-4">Sun, June 12 | 10:30am-12pm</p>
+                        <p class="mb-6">Dive into creativity with ocean-themed crafts, mermaid storytelling, and a treasure hunt!</p>
+                        <a href="#booking" class="btn-primary text-white px-6 py-2 rounded-full font-bold text-sm block text-center">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Session 2 -->
+                <div class="border-2 border-pink-100 rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/children/640x360/4" alt="Sensory play" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="heading-font text-2xl font-bold">Sensory Wonderland</h3>
+                            <div class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm font-bold">0-3</div>
+                        </div>
+                        <p class="text-gray-600 mb-4">Sun, June 12 | 1:30-3pm</p>
+                        <p class="mb-6">Explore textures, lights, and sounds in our specially designed sensory play area.</p>
+                        <a href="#booking" class="btn-primary text-white px-6 py-2 rounded-full font-bold text-sm block text-center">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Session 3 -->
+                <div class="border-2 border-pink-100 rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/children/640x360/5" alt="Space theme" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="heading-font text-2xl font-bold">Space Explorers</h3>
+                            <div class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-bold">3+</div>
+                        </div>
+                        <p class="text-gray-600 mb-4">Sun, June 19 | 10:30am-12pm</p>
+                        <p class="mb-6">Blast off on an intergalactic adventure with rocket building, alien crafts, and cosmic games!</p>
+                        <a href="#booking" class="btn-primary text-white px-6 py-2 rounded-full font-bold text-sm block text-center">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border-2 border-blue-500 text-blue-600 px-8 py-3 rounded-full font-bold text-lg">
+                    View Full Schedule
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Parties Section -->
+    <section id="birthdays" class="py-16 px-4 playful-bg">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                Birthday <span class="text-pink-500">Parties</span>
+            </h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/children/640x360/6" alt="Birthday party celebration" class="rounded-2xl shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h3 class="heading-font text-3xl font-bold mb-4 text-blue-600">Celebrate With Us!</h3>
+                    <p class="mb-6 text-lg">
+                        Make your child's birthday extra special with our themed party packages. We handle everything so you can enjoy the celebration too!
+                    </p>
+                    
+                    <div class="mb-8">
+                        <h4 class="heading-font text-xl font-bold mb-3 text-pink-600">Party Packages Include:</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="gift" class="text-pink-500 mr-2"></i>
+                                <span>2-hour private use of our play space</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="text-pink-500 mr-2"></i>
+                                <span>Party host to lead games and activities</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="award" class="text-pink-500 mr-2"></i>
+                                <span>Choice of theme (princess, superhero, dinosaur, etc.)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="music" class="text-pink-500 mr-2"></i>
+                                <span>Music, dancing, and party games</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="heart" class="text-pink-500 mr-2"></i>
+                                <span>All decorations and tableware</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <a href="#contact" class="btn-primary text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg inline-block">
+                        Inquire About Parties
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                Our <span class="text-pink-500">Gallery</span>
+            </h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up">
+                    <img src="http://static.photos/children/320x240/7" alt="Children crafting" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/children/320x240/8" alt="Sensory play" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/children/320x240/9" alt="Music time" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/children/320x240/10" alt="Birthday celebration" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up">
+                    <img src="http://static.photos/children/320x240/11" alt="Story time" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/children/320x240/12" alt="Dress up" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/children/320x240/13" alt="Outdoor play" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="overflow-hidden rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/children/320x240/14" alt="Group activity" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border-2 border-pink-500 text-pink-600 px-8 py-3 rounded-full font-bold text-lg">
+                    See More Photos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-16 px-4 playful-bg">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                How It <span class="text-pink-500">Works</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up">
+                    <div class="bg-pink-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="heading-font text-2xl font-bold text-pink-600">1</span>
+                    </div>
+                    <h3 class="heading-font text-2xl font-bold mb-4 text-blue-600">Check Our Schedule</h3>
+                    <p>Browse our upcoming sessions and find one that suits your child's age and interests.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="heading-font text-2xl font-bold text-blue-600">2</span>
+                    </div>
+                    <h3 class="heading-font text-2xl font-bold mb-4 text-blue-600">Book Your Spot</h3>
+                    <p>Reserve online or drop in (space permitting). We recommend booking popular sessions in advance.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="heading-font text-2xl font-bold text-yellow-600">3</span>
+                    </div>
+                    <h3 class="heading-font text-2xl font-bold mb-4 text-blue-600">Come Play & Learn</h3>
+                    <p>Arrive 10 minutes early, get comfortable, and watch your child explore and create!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="heading-font text-4xl font-bold text-center mb-16" data-aos="fade-up">
+                Get In <span class="text-pink-500">Touch</span>
+            </h2>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8" data-aos="fade-right">
+                    <h3 class="heading-font text-2xl font-bold mb-4 text-blue-600">Our Location</h3>
+                    <p class="mb-6">123 Playful Lane<br>London, W10 5AB</p>
+                    
+                    <div class="mb-8">
+                        <h4 class="heading-font text-xl font-bold mb-3 text-pink-600">Opening Hours</h4>
+                        <p class="mb-2">Sunday: 10am - 5pm</p>
+                        <p>Monday-Saturday: Private bookings only</p>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i data-feather="mail" class="text-pink-500 mr-3"></i>
+                            <a href="mailto:hello@playandstayclub.com" class="hover:text-pink-500">hello@playandstayclub.com</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="phone" class="text-pink-500 mr-3"></i>
+                            <a href="tel:+442071234567" class="hover:text-pink-500">020 7123 4567</a>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="heading-font text-xl font-bold mb-3 text-blue-600">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-pink-100 p-3 rounded-full hover:bg-pink-200 transition">
+                                <i data-feather="instagram" class="text-pink-500"></i>
+                            </a>
+                            <a href="#" class="bg-blue-100 p-3 rounded-full hover:bg-blue-200 transition">
+                                <i data-feather="facebook" class="text-blue-500"></i>
+                            </a>
+                            <a href="#" class="bg-yellow-100 p-3 rounded-full hover:bg-yellow-200 transition">
+                                <i data-feather="twitter" class="text-yellow-500"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="bg-gray-100 p-8 rounded-2xl">
+                        <h3 class="heading-font text-2xl font-bold mb-6 text-blue-600">Send Us a Message</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block mb-2 font-medium">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-300">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block mb-2 font-medium">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-300">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block mb-2 font-medium">Your Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-300"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary text-white px-6 py-3 rounded-full font-bold w-full">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.040392042127!2d-0.1837856842298556!3d51.51424117963635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876055cba1c5e9d%3A0x1baf8a1c7e8c0b5e!2sChelsea%2C%20London!5e0!3m2!1sen!2suk!4v1623941912345!5m2!1sen!2suk" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="heading-font text-xl font-bold mb-4">Play & Stay Club</h3>
+                    <p>Where imagination comes to play!</p>
+                </div>
+                <div>
+                    <h4 class="heading-font text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="hover:text-pink-300">About Us</a></li>
+                        <li><a href="#schedule" class="hover:text-pink-300">Schedule</a></li>
+                        <li><a href="#birthdays" class="hover:text-pink-300">Birthday Parties</a></li>
+                        <li><a href="#contact" class="hover:text-pink-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="heading-font text-lg font-bold mb-4">Policies</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-pink-300">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-pink-300">Safeguarding</a></li>
+                        <li><a href="#" class="hover:text-pink-300">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-pink-300">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="heading-font text-lg font-bold mb-4">Newsletter</h4>
+                    <p class="mb-4">Subscribe for updates on new sessions and special events!</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg text-gray-800 w-full">
+                        <button type="submit" class="bg-pink-500 px-4 py-2 rounded-r-lg hover:bg-pink-600 transition">
+                            <i data-feather="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-700 text-center">
+                <p>&copy; 2023 Play & Stay Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+        
+        // Initialize animations and icons
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            feather.replace();
+        });
+    </script>
+</body>
+</html>
